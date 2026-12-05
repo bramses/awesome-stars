@@ -659,7 +659,6 @@
 - [ttezel/twit](https://github.com/ttezel/twit) - Twitter API Client for node (REST & Streaming API)
 - [pissang/little-big-city](https://github.com/pissang/little-big-city) - 
 - [generative-design/Code-Package-p5.js](https://github.com/generative-design/Code-Package-p5.js) - Code package of the book: Generative Design – Creative Coding for the Web with JavaScript in p5.js
-- [paperjs/paper.js](https://github.com/paperjs/paper.js) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey
 - [VincentGarreau/particles.js](https://github.com/VincentGarreau/particles.js) - A lightweight JavaScript library for creating particles
 - [processing/p5.js](https://github.com/processing/p5.js) - p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processin
 - [mattdesl/canvas-sketch-util](https://github.com/mattdesl/canvas-sketch-util) - Utilities for sketching in Canvas, WebGL and generative art
@@ -1738,6 +1737,7 @@
 - [terkelg/deakins](https://github.com/terkelg/deakins) - 🎥 Small Canvas 2D Camera
 - [grid-js/gridjs](https://github.com/grid-js/gridjs) - Advanced table plugin
 - [justadudewhohacks/face-api.js](https://github.com/justadudewhohacks/face-api.js) - JavaScript API for face detection and face recognition in the browser and nodejs with tensorflow.js
+- [paperjs/paper.js](https://github.com/paperjs/paper.js) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey
 - [babel/babel](https://github.com/babel/babel) - 🐠 Babel is a compiler for writing next generation JavaScript.
 - [williamngan/pts](https://github.com/williamngan/pts) - A library for visualization and creative-coding
 - [strapi/strapi](https://github.com/strapi/strapi) - 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
