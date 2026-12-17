@@ -1091,7 +1091,7 @@
 - [mmohades/Venmo](https://github.com/mmohades/Venmo) - Venmo API client for Python
 - [nvbn/thefuck](https://github.com/nvbn/thefuck) - Magnificent app which corrects your previous console command.
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) - All Algorithms implemented in Python
-- [miguelgrinberg/Flask-HTTPAuth](https://github.com/miguelgrinberg/Flask-HTTPAuth) - Simple extension that provides Basic, Digest and Token HTTP authentication for Flask routes
+- [miguelgrinberg/Flask-HTTPAuth](https://github.com/miguelgrinberg/Flask-HTTPAuth) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-httpauth
 - [pallets/click](https://github.com/pallets/click) - Python composable command line interface toolkit
 - [dbader/schedule](https://github.com/dbader/schedule) - Python job scheduling for humans.
 - [huggingface/datasets](https://github.com/huggingface/datasets) - 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools
